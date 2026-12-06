@@ -200,18 +200,19 @@ const completedProjects: ProjectInput[] = [
     location: "Elbow Park, Calgary",
     category: "Complete Renovations",
     description:
-      "Exterior, roofing, and interior work coordinated as one project: a hardwood deck extension, epoxy pebble surfacing, a new SBS flat roof and attic insulation, two offices in custom walnut veneer millwork, and a powder room with custom metalwork.",
+      "Exterior and interior improvements coordinated with specialized trades: restored rear exterior woodwork, a new SBS flat roof, spray foam attic insulation, water damage restoration, and a powder room with custom metalwork.",
     body: [
-      "This Elbow project brought exterior improvements and detailed interior work together in one coordinated renovation. We removed the existing exterior tile and installed epoxy pebble surfacing for improved traction. A newly built deck structure extended the existing deck, finished in exotic hardwood decking, and the existing flat roof was replaced with an SBS roofing system.",
-      "Inside, we renovated a main office and a second office/bedroom with extensive custom walnut veneer millwork: built-in shelving, cabinetry, bookcases, and wall panels paired with wallpaper and integrated LED lighting. The powder room received a quartz countertop, a new sink, decorative wallpaper, a custom metal mirror frame, and a custom metal window detail.",
-      "The project also included repairs to water damage in the second office/bedroom. To address attic rain issues, conventional batt insulation was removed and spray foam installed along the attic floor.",
+      "This Elbow Park project brought together extensive exterior improvements and detailed interior renovations through coordinated project management and collaboration with specialized trades.",
+      "Exterior improvements included the refinishing and staining of the rear exterior woodwork, including window surrounds and timber cladding, to restore its natural appearance. The existing flat roof was also replaced with an SBS roofing system.",
+      "Interior improvements included wallpaper installation, integrated LED lighting and powder room renovations featuring a quartz countertop, new sink, decorative wallpaper, a custom metal mirror frame and a custom metal window detail.",
+      "The scope also included restoration of water damage in the secondary office/bedroom. To address attic rain issues, conventional batt insulation was removed, and spray foam insulation was installed along the attic floor.",
+      "Project coordination, trade management and construction oversight were provided by Christian Dracek prior to the establishment of D2 Design Build, forming part of the company’s founder portfolio.",
     ],
     image: "/photos/project-elbow-powder-room.jpg",
     imageAlt:
       "Powder room with a floating walnut vanity, vessel sink, geometric tile, and a custom black metal mirror frame and window screen.",
     gallery: [
-      { src: "/photos/projects/elbow-property-2.jpg", alt: "Extended deck finished in exotic hardwood along the rear of the home." },
-      { src: "/photos/projects/elbow-property-3.jpg", alt: "Rear patio finished in epoxy pebble surfacing." },
+      { src: "/photos/projects/elbow-property-3.jpg", alt: "Rear of the home with refinished timber cladding and window surrounds." },
       { src: "/photos/projects/elbow-property-4.jpg", alt: "Side courtyard walkway with custom black metal screens." },
     ],
   },
